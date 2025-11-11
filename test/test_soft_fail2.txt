@@ -1,0 +1,1 @@
+if a > a then (a := a; a := a;) else a := a
